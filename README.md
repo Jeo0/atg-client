@@ -66,10 +66,12 @@ atg-client/
 │   ├── build/              # Compiled output (generated, not tracked)
 │   └── Makefile            # Build script (cross-platform: Linux & Windows)
 │
-├── hardware/               # Hardware design files
-│   ├── KiCad/              # PCB schematics and layouts
-│   ├── diamond/            # Diamond-pattern transducer array designs
-│   ├── lib/                # KiCad component libraries
+├── hardware/               # Hardware design files (KiCad 10), see hardware/README.md
+│   ├── projects/           # KiCad projects (fpgapcb, arraypcb, arrayboard, ...)
+│   ├── libraries/          # Custom symbols, footprints and 3D models (project-relative)
+│   ├── lib/                # Legacy component libraries
+│   ├── tools/              # check_kicad_portability.py
+│   ├── diamond/            # Lattice Diamond FPGA projects
 │   └── docs/               # Hardware documentation
 │
 ├── TODO                    # Active development notes

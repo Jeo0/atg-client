@@ -1,8 +1,19 @@
-hardware/KiCad/shematic1/.history/
-hardware/projects/KiCad/**/.history/
-hardware/projects/fpgapcb/.history/
-hardware/fpgapcb/.history/
-hardware/project/fpgapcb/~link.kicad_pro.lck
-hardware/project/fpgapcb/~link.kicad_sch.lck
-hardware/projects/fpgapcb/~link.kicad_pro.lck
-hardware/projects/fpgapcb/~link.kicad_sch.lck
+# ---------------------------------------------------------------
+# KiCad: per-user and auto-generated files. Never commit these.
+# (see hardware/README.md)
+# ---------------------------------------------------------------
+# lock files (cause "file is already open by another user")
+*.lck
+# per-user view settings (open sheets, layer visibility, ...)
+*.kicad_prl
+# automatic backups / autosaves
+*-backups/
+_autosave-*
+\#auto_saved_files\#
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+# caches
+fp-info-cache
+# VS Code "Local History" extension
+.history/

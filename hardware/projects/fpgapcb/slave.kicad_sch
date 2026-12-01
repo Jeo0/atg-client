@@ -5,7 +5,7 @@
 	(uuid "3ec94ef7-cf8d-409d-a334-c6f12db2223f")
 	(paper "User" 736.6 584.2)
 	(lib_symbols
-		(symbol "2026-09-21_19-06-34:MX25L3206EM2I-12G"
+		(symbol "ATG_Memory_Flash:MX25L3206EM2I-12G"
 			(pin_names
 				(offset 0.254)
 			)
@@ -34,7 +34,7 @@
 					)
 				)
 			)
-			(property "Footprint" "SOP8L_200MIL_6110-1406_MAC"
+			(property "Footprint" "ATG_Package_SO:SOP8L_200MIL_6110-1406_MAC"
 				(at 15.24 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -297,7 +297,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "40 MHz oscillator:SX1M40.000M10F30TNN COPY"
+		(symbol "ATG_Oscillator:SX1M40.000M10F30TNN"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -400,7 +400,7 @@
 					)
 				)
 			)
-			(symbol "SX1M40.000M10F30TNN COPY_0_0"
+			(symbol "SX1M40.000M10F30TNN_0_0"
 				(rectangle
 					(start -7.62 5.08)
 					(end 7.62 -5.08)
@@ -498,7 +498,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "74HC14D-Q100_118:74HC14D-Q100,118"
+		(symbol "ATG_74xx:74HC14D-Q100,118"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -526,7 +526,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "SOIC127P600X175-14N"
+			(property "Footprint" "ATG_Package_SO:SOIC127P600X175-14N"
 				(at 21.59 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -888,7 +888,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CRJ011-ML3-TH:CRJ011-ML3-TH"
+		(symbol "ATG_Connector:CRJ011-ML3-TH"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -916,7 +916,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "CRJ011ML3TH"
+			(property "Footprint" "ATG_Connector:CRJ011ML3TH"
 				(at 21.59 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4473,7 +4473,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LFE5U-25F-7TG144C:LFE5U-25F-7TG144C"
+		(symbol "ATG_FPGA_Lattice:LFE5U-25F-7TG144C"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7141,7 +7141,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LVDS_transmitter_sn:SN65LVDS32DR"
+		(symbol "ATG_Interface_LineReceiver:SN65LVDS32DR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7167,7 +7167,7 @@
 					)
 				)
 			)
-			(property "Footprint" "LVDS_footprint:SN65LVDS32DR-RECEIVER"
+			(property "Footprint" "ATG_Package_SO:SN65LVDS32DR-RECEIVER"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7583,7 +7583,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PS1203-D32_R1_00301:PS1203-D32_R1_00301"
+		(symbol "ATG_Power_Protection:PS1203-D32_R1_00301"
 			(pin_names
 				(hide yes)
 			)
@@ -7614,7 +7614,7 @@
 					(justify left bottom)
 				)
 			)
-			(property "Footprint" "PS1203D32_R1_00301"
+			(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 				(at 12.7 -93.65 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8032,7 +8032,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:JEN1006-3.3V-ULC"
+		(symbol "ATG_Power_Protection:JEN1006-3.3V-ULC"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -8058,7 +8058,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:DFN1006-2L-BI"
+			(property "Footprint" "ATG_Diode_SMD:DFN1006-2L-BI"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -21787,7 +21787,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 114.3 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -21819,7 +21819,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 20.65 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -22111,7 +22111,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 152.4 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -22143,7 +22143,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 58.75 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -22342,7 +22342,7 @@
 		)
 	)
 	(symbol
-		(lib_id "74HC14D-Q100_118:74HC14D-Q100,118")
+		(lib_id "ATG_74xx:74HC14D-Q100,118")
 		(at 596.9 130.81 90)
 		(unit 1)
 		(body_style 1)
@@ -22375,7 +22375,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SOIC127P600X175-14N"
+		(property "Footprint" "ATG_Package_SO:SOIC127P600X175-14N"
 			(at 691.82 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -22522,7 +22522,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 152.4 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -22554,7 +22554,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 246.05 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -22848,7 +22848,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 260.35 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -22880,7 +22880,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 166.7 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -23154,7 +23154,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 317.5 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -23186,7 +23186,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 223.85 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -23947,7 +23947,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 158.75 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -23979,7 +23979,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 252.4 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -24428,7 +24428,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 120.65 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -24460,7 +24460,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 27 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -24812,7 +24812,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 266.7 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -24844,7 +24844,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 360.35 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -25865,7 +25865,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 273.05 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -25897,7 +25897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 366.7 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -26091,7 +26091,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 311.15 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -26123,7 +26123,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 217.5 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -26568,7 +26568,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 146.05 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -26600,7 +26600,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 239.7 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -27214,7 +27214,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 146.05 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -27246,7 +27246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 52.4 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -27357,7 +27357,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CRJ011-ML3-TH:CRJ011-ML3-TH")
+		(lib_id "ATG_Connector:CRJ011-ML3-TH")
 		(at 176.53 314.96 0)
 		(unit 1)
 		(body_style 1)
@@ -27388,7 +27388,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CRJ011ML3TH"
+		(property "Footprint" "ATG_Connector:CRJ011ML3TH"
 			(at 198.12 409.88 0)
 			(hide yes)
 			(show_name no)
@@ -27700,7 +27700,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 285.75 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -27732,7 +27732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 192.1 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -27928,7 +27928,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 260.35 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -27960,7 +27960,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 354 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -28571,7 +28571,7 @@
 		)
 	)
 	(symbol
-		(lib_id "40 MHz oscillator:SX1M40.000M10F30TNN COPY")
+		(lib_id "ATG_Oscillator:SX1M40.000M10F30TNN")
 		(at 100.33 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -28793,7 +28793,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LFE5U-25F-7TG144C:LFE5U-25F-7TG144C")
+		(lib_id "ATG_FPGA_Lattice:LFE5U-25F-7TG144C")
 		(at 373.38 107.95 0)
 		(unit 1)
 		(body_style 1)
@@ -28824,7 +28824,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LFE5U-25F-7TG144C:LFE5U-25F-7TG144C"
+		(property "Footprint" "ATG_Package_QFP:LFE5U-25F-7TG144C"
 			(at 373.38 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -29474,7 +29474,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LVDS_transmitter_sn:SN65LVDS32DR")
+		(lib_id "ATG_Interface_LineReceiver:SN65LVDS32DR")
 		(at 97.79 236.22 0)
 		(unit 1)
 		(body_style 1)
@@ -29505,7 +29505,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LVDS_footprint:SN65LVDS32DR-RECEIVER"
+		(property "Footprint" "ATG_Package_SO:SN65LVDS32DR-RECEIVER"
 			(at 97.79 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -29657,7 +29657,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 133.35 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -29689,7 +29689,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 39.7 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -30883,7 +30883,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 279.4 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -30915,7 +30915,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 185.75 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -31441,7 +31441,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 127 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -31473,7 +31473,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 33.35 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -31662,7 +31662,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 127 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -31694,7 +31694,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 220.65 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -31883,7 +31883,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 139.7 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -31915,7 +31915,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 46.05 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -32694,7 +32694,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:JEN1006-3.3V-ULC")
+		(lib_id "ATG_Power_Protection:JEN1006-3.3V-ULC")
 		(at 76.2 293.37 90)
 		(unit 1)
 		(body_style 1)
@@ -32726,7 +32726,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:DFN1006-2L-BI"
+		(property "Footprint" "ATG_Diode_SMD:DFN1006-2L-BI"
 			(at 83.82 293.37 0)
 			(hide yes)
 			(show_name no)
@@ -33818,7 +33818,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CRJ011-ML3-TH:CRJ011-ML3-TH")
+		(lib_id "ATG_Connector:CRJ011-ML3-TH")
 		(at 176.53 287.02 0)
 		(unit 1)
 		(body_style 1)
@@ -33849,7 +33849,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CRJ011ML3TH"
+		(property "Footprint" "ATG_Connector:CRJ011ML3TH"
 			(at 198.12 381.94 0)
 			(hide yes)
 			(show_name no)
@@ -34178,7 +34178,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 171.45 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -34210,7 +34210,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 265.1 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -34660,7 +34660,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 292.1 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -34692,7 +34692,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 198.45 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -34881,7 +34881,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LVDS_transmitter_sn:SN65LVDS32DR")
+		(lib_id "ATG_Interface_LineReceiver:SN65LVDS32DR")
 		(at 179.07 198.12 0)
 		(unit 1)
 		(body_style 1)
@@ -34912,7 +34912,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LVDS_footprint:SN65LVDS32DR-RECEIVER"
+		(property "Footprint" "ATG_Package_SO:SN65LVDS32DR-RECEIVER"
 			(at 179.07 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -35064,7 +35064,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 171.45 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -35096,7 +35096,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 77.8 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -35813,7 +35813,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 304.8 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -35845,7 +35845,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 211.15 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -35956,7 +35956,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 266.7 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -35988,7 +35988,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 173.05 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -36765,7 +36765,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 165.1 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -36797,7 +36797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 71.45 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -36908,7 +36908,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 139.7 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -36940,7 +36940,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 233.35 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -37492,7 +37492,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 133.35 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -37524,7 +37524,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 227 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -37635,7 +37635,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 311.15 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -37667,7 +37667,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 404.8 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -38348,7 +38348,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 298.45 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -38380,7 +38380,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 392.1 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -38656,7 +38656,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 298.45 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -38688,7 +38688,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 204.8 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -39561,7 +39561,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 279.4 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -39593,7 +39593,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 373.05 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -40365,7 +40365,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 304.8 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -40397,7 +40397,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 398.45 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -40508,7 +40508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 120.65 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -40540,7 +40540,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 214.3 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -40736,7 +40736,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 165.1 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -40768,7 +40768,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 258.75 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -41968,7 +41968,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 114.3 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -42000,7 +42000,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 207.95 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -42367,7 +42367,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CRJ011-ML3-TH:CRJ011-ML3-TH")
+		(lib_id "ATG_Connector:CRJ011-ML3-TH")
 		(at 177.8 344.17 0)
 		(unit 1)
 		(body_style 1)
@@ -42398,7 +42398,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CRJ011ML3TH"
+		(property "Footprint" "ATG_Connector:CRJ011ML3TH"
 			(at 199.39 439.09 0)
 			(hide yes)
 			(show_name no)
@@ -43924,7 +43924,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 292.1 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -43956,7 +43956,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 385.75 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -44067,7 +44067,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 158.75 509.27 270)
 		(unit 1)
 		(body_style 1)
@@ -44099,7 +44099,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 65.1 521.97 0)
 			(hide yes)
 			(show_name no)
@@ -44449,7 +44449,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:JEN1006-3.3V-ULC")
+		(lib_id "ATG_Power_Protection:JEN1006-3.3V-ULC")
 		(at 590.55 148.59 270)
 		(unit 1)
 		(body_style 1)
@@ -44481,7 +44481,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:DFN1006-2L-BI"
+		(property "Footprint" "ATG_Diode_SMD:DFN1006-2L-BI"
 			(at 582.93 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -44563,7 +44563,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LVDS_transmitter_sn:SN65LVDS32DR")
+		(lib_id "ATG_Interface_LineReceiver:SN65LVDS32DR")
 		(at 97.79 198.12 0)
 		(unit 1)
 		(body_style 1)
@@ -44594,7 +44594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LVDS_footprint:SN65LVDS32DR-RECEIVER"
+		(property "Footprint" "ATG_Package_SO:SN65LVDS32DR-RECEIVER"
 			(at 97.79 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -45070,7 +45070,7 @@
 		)
 	)
 	(symbol
-		(lib_id "2026-09-21_19-06-34:MX25L3206EM2I-12G")
+		(lib_id "ATG_Memory_Flash:MX25L3206EM2I-12G")
 		(at 627.38 76.2 0)
 		(unit 1)
 		(body_style 1)
@@ -45101,7 +45101,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOP8L_200MIL_6110-1406_MAC"
+		(property "Footprint" "ATG_Package_SO:SOP8L_200MIL_6110-1406_MAC"
 			(at 642.62 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -45983,7 +45983,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 273.05 510.54 270)
 		(unit 1)
 		(body_style 1)
@@ -46015,7 +46015,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 179.4 523.24 0)
 			(hide yes)
 			(show_name no)
@@ -46297,7 +46297,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 285.75 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -46329,7 +46329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 379.4 403.86 0)
 			(hide yes)
 			(show_name no)
@@ -46524,7 +46524,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:JEN1006-3.3V-ULC")
+		(lib_id "ATG_Power_Protection:JEN1006-3.3V-ULC")
 		(at 82.55 293.37 90)
 		(unit 1)
 		(body_style 1)
@@ -46556,7 +46556,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:DFN1006-2L-BI"
+		(property "Footprint" "ATG_Diode_SMD:DFN1006-2L-BI"
 			(at 90.17 293.37 0)
 			(hide yes)
 			(show_name no)
@@ -47156,7 +47156,7 @@
 		)
 	)
 	(symbol
-		(lib_id "PS1203-D32_R1_00301:PS1203-D32_R1_00301")
+		(lib_id "ATG_Power_Protection:PS1203-D32_R1_00301")
 		(at 317.5 416.56 90)
 		(unit 1)
 		(body_style 1)
@@ -47188,7 +47188,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PS1203D32_R1_00301"
+		(property "Footprint" "ATG_Diode_SMD:PS1203D32_R1_00301"
 			(at 411.15 403.86 0)
 			(hide yes)
 			(show_name no)
