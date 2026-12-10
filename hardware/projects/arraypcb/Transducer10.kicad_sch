@@ -5,412 +5,6 @@
 	(uuid "11d2208e-5d0e-4ee0-850e-7ca8d202d4df")
 	(paper "A4")
 	(lib_symbols
-		(symbol "ATG_Driver_FET:MIC4127YML-TR"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 27.94 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "MIC4127YML-TR"
-				(at 27.94 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "MIC4127YML-TR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "MIC4127YML-TR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "MLF-8_ML_MCH MLF-8_ML_MCH-M MLF-8_ML_MCH-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MIC4127YML-TR_0_1"
-				(polyline
-					(pts
-						(xy 7.0993 -2.54) (xy 6.0579 -2.0193)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.0993 -2.54) (xy 6.0579 -3.0607)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.0993 -7.62) (xy 6.0579 -7.0993)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.0993 -7.62) (xy 6.0579 -8.1407)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 -15.24)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -15.24) (xy 48.26 -15.24)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.26 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.26 -15.24) (xy 48.26 5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.7807 -4.5593) (xy 49.8221 -5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.7807 -5.6007) (xy 49.8221 -5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.7807 -9.6393) (xy 49.8221 -10.16)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.7807 -10.6807) (xy 49.8221 -10.16)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin no_connect line
-					(at 0 0 0)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "INA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -7.62 0)
-					(length 7.62)
-					(name "INB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 55.88 -10.16 180)
-					(length 7.62)
-					(name "OUTB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 55.88 -7.62 180)
-					(length 7.62)
-					(name "VS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 55.88 -5.08 180)
-					(length 7.62)
-					(name "OUTA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 55.88 -2.54 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 55.88 0 180)
-					(length 7.62)
-					(name "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ATG_74xx:74HC595D"
 			(pin_names
 				(offset 0.254)
@@ -839,6 +433,412 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ATG_Driver_FET:MIC4127YML-TR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 27.94 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "MIC4127YML-TR"
+				(at 27.94 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "MIC4127YML-TR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MIC4127YML-TR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MLF-8_ML_MCH MLF-8_ML_MCH-M MLF-8_ML_MCH-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MIC4127YML-TR_0_1"
+				(polyline
+					(pts
+						(xy 7.0993 -2.54) (xy 6.0579 -2.0193)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.0993 -2.54) (xy 6.0579 -3.0607)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.0993 -7.62) (xy 6.0579 -7.0993)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.0993 -7.62) (xy 6.0579 -8.1407)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -15.24)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -15.24) (xy 48.26 -15.24)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 -15.24) (xy 48.26 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.7807 -4.5593) (xy 49.8221 -5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.7807 -5.6007) (xy 49.8221 -5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.7807 -9.6393) (xy 49.8221 -10.16)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.7807 -10.6807) (xy 49.8221 -10.16)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin no_connect line
+					(at 0 0 0)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "INA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "INB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -10.16 180)
+					(length 7.62)
+					(name "OUTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 55.88 -7.62 180)
+					(length 7.62)
+					(name "VS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -5.08 180)
+					(length 7.62)
+					(name "OUTA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 55.88 -2.54 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 55.88 0 180)
+					(length 7.62)
+					(name "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2595,7 +2595,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c60f8af-26b3-4670-8082-2af8c6fa1e13")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR0109"
 			(at 92.71 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -2661,7 +2661,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0118")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 			)
@@ -2676,10 +2676,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "16e55b0a-7420-4313-9443-5936b350b021")
-		(property "Reference" "U53"
+		(property "Reference" "U37"
 			(at 120.65 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2699,7 +2699,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
+		(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH-M"
 			(at 92.71 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2724,6 +2724,39 @@
 			)
 		)
 		(property "Description" ""
+			(at 92.71 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 92.71 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Microchip Technology"
+			(at 92.71 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MIC4127YML-TR"
 			(at 92.71 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2770,7 +2803,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "U53")
+					(reference "U37")
 					(unit 1)
 				)
 			)
@@ -2785,10 +2818,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "19b89871-66e8-47b9-9bde-f00f8efc1e88")
-		(property "Reference" "LS76"
+		(property "Reference" "LS60"
 			(at 205.74 73.6599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2843,6 +2876,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 200.66 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7b94a8b3-f6ca-4a00-8b45-1fcf221b46bc")
 		)
@@ -2858,7 +2902,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "LS76")
+					(reference "LS60")
 					(unit 1)
 				)
 			)
@@ -2873,10 +2917,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "1caac7a7-a409-4723-bbe5-448b125ebfa0")
-		(property "Reference" "LS74"
+		(property "Reference" "LS58"
 			(at 204.47 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2931,6 +2975,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 199.39 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a15e897a-b2d4-40dc-977d-b6b405c4bf59")
 		)
@@ -2946,7 +3001,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "LS74")
+					(reference "LS58")
 					(unit 1)
 				)
 			)
@@ -2964,7 +3019,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "51ae6027-2572-4471-90de-dca39b0e5683")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR0111"
 			(at 93.98 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -3030,7 +3085,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0120")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 			)
@@ -3048,7 +3103,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5bf4c2ab-af03-4d73-80c9-a609a3a0f9c0")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0105"
 			(at 29.21 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -3114,7 +3169,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0114")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -3129,10 +3184,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "5ecb511f-5d28-496e-86b2-91fd845ccb76")
-		(property "Reference" "LS75"
+		(property "Reference" "LS59"
 			(at 205.74 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3187,6 +3242,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 200.66 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "851b2a3b-4cf6-4a32-b960-3036edd1a7e5")
 		)
@@ -3202,7 +3268,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "LS75")
+					(reference "LS59")
 					(unit 1)
 				)
 			)
@@ -3220,7 +3286,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "621bf8f8-e4d3-4fba-b423-110cdc8a583e")
-		(property "Reference" "U51"
+		(property "Reference" "U35"
 			(at 62.23 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3240,7 +3306,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
+		(property "Footprint" "ATG_Package_SO:SOIC16_TOS-M"
 			(at 41.91 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3252,7 +3318,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://toshiba.semicon-storage.com/info/docget.jsp?did=36768&prodName=74HC595D"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C5947.pdf"
 			(at 41.91 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3265,6 +3331,39 @@
 			)
 		)
 		(property "Description" ""
+			(at 41.91 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C5947"
+			(at 41.91 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Nexperia"
+			(at 41.91 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HC595D,118"
 			(at 41.91 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3332,7 +3431,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "U51")
+					(reference "U35")
 					(unit 1)
 				)
 			)
@@ -3350,7 +3449,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "627a7bf4-dc1e-457b-a797-2b172c941b65")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0114"
 			(at 256.54 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3416,7 +3515,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0123")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -3434,7 +3533,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63e5e2b4-1be2-43de-8d1c-7c8b406295ad")
-		(property "Reference" "C19"
+		(property "Reference" "C15"
 			(at 259.08 35.5662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3467,7 +3566,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C49678.pdf"
 			(at 256.54 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3479,6 +3578,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 256.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C49678"
+			(at 256.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "YAGEO"
+			(at 256.54 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 256.54 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3504,7 +3636,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "C19")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -3522,7 +3654,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b92ca69-755a-4710-968d-70dafef1312c")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0117"
 			(at 270.51 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -3588,7 +3720,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0126")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -3603,10 +3735,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6d2ae17c-2e75-4562-9328-3135e898adbb")
-		(property "Reference" "LS78"
+		(property "Reference" "LS62"
 			(at 208.28 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3661,6 +3793,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 203.2 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f44d8d46-1621-42af-874b-51ae1dbd7b51")
 		)
@@ -3676,7 +3819,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "LS78")
+					(reference "LS62")
 					(unit 1)
 				)
 			)
@@ -3694,7 +3837,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d2c7880-5a44-49de-a393-716bbace8a08")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR0108"
 			(at 92.71 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -3760,7 +3903,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0117")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -3775,10 +3918,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "75f546de-669b-4f35-b6c7-3423f16610bb")
-		(property "Reference" "U55"
+		(property "Reference" "U39"
 			(at 121.92 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3798,7 +3941,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
+		(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH-M"
 			(at 93.98 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3823,6 +3966,39 @@
 			)
 		)
 		(property "Description" ""
+			(at 93.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 93.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Microchip Technology"
+			(at 93.98 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MIC4127YML-TR"
 			(at 93.98 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3869,7 +4045,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "U55")
+					(reference "U39")
 					(unit 1)
 				)
 			)
@@ -3887,7 +4063,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83fb53a4-417f-4ed3-ac87-50b6329a9cb1")
-		(property "Reference" "C20"
+		(property "Reference" "C16"
 			(at 273.05 35.5662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3920,7 +4096,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C49678.pdf"
 			(at 270.51 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3932,6 +4108,39 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 270.51 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C49678"
+			(at 270.51 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "YAGEO"
+			(at 270.51 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 270.51 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3957,7 +4166,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "C20")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -3975,7 +4184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cf6a2df-8bf7-4b76-b53b-002218118510")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR0113"
 			(at 191.77 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -4041,7 +4250,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0122")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 			)
@@ -4056,10 +4265,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "8f1dda94-538f-4863-8153-e4864f1f25ae")
-		(property "Reference" "LS79"
+		(property "Reference" "LS63"
 			(at 208.28 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4114,6 +4323,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 203.2 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "96b13d1d-ce90-492e-864f-78b6b082bce6")
 		)
@@ -4129,7 +4349,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "LS79")
+					(reference "LS63")
 					(unit 1)
 				)
 			)
@@ -4144,10 +4364,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "97d3e6f5-c7b2-4ba7-aa14-14593029a51a")
-		(property "Reference" "LS73"
+		(property "Reference" "LS57"
 			(at 204.47 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4202,6 +4422,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 199.39 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2bf16933-5fe4-45ea-ac7e-ad4ed62d7e22")
 		)
@@ -4217,7 +4448,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "LS73")
+					(reference "LS57")
 					(unit 1)
 				)
 			)
@@ -4232,10 +4463,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "a1968331-fb2a-4c18-a8be-d50d13c02e3d")
-		(property "Reference" "U54"
+		(property "Reference" "U38"
 			(at 121.92 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4255,7 +4486,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
+		(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH-M"
 			(at 93.98 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -4280,6 +4511,39 @@
 			)
 		)
 		(property "Description" ""
+			(at 93.98 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 93.98 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Microchip Technology"
+			(at 93.98 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MIC4127YML-TR"
 			(at 93.98 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -4326,7 +4590,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "U54")
+					(reference "U38")
 					(unit 1)
 				)
 			)
@@ -4344,7 +4608,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a2b9481f-111e-432b-959b-121a4ff364a3")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR0110"
 			(at 93.98 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4410,7 +4674,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0119")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -4425,10 +4689,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ba2170e5-a45c-4171-aec6-454d58ba4c02")
-		(property "Reference" "LS80"
+		(property "Reference" "LS64"
 			(at 208.28 143.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4483,6 +4747,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 203.2 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "93958dde-ae56-450f-b2ff-9c9e77ac60eb")
 		)
@@ -4498,7 +4773,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "LS80")
+					(reference "LS64")
 					(unit 1)
 				)
 			)
@@ -4516,7 +4791,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be0639c5-10d8-4730-b62a-975ab4445bcf")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR0115"
 			(at 256.54 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4582,7 +4857,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0124")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 			)
@@ -4597,10 +4872,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "c33b24c3-e123-4358-a37d-e63eb967dd7f")
-		(property "Reference" "U52"
+		(property "Reference" "U36"
 			(at 120.65 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4620,7 +4895,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:DFN-8-1EP_3x3mm_P0.65mm_EP1.55x2.4mm"
+		(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH-M"
 			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4645,6 +4920,39 @@
 			)
 		)
 		(property "Description" ""
+			(at 92.71 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" ""
+			(at 92.71 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Microchip Technology"
+			(at 92.71 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MIC4127YML-TR"
 			(at 92.71 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4691,7 +4999,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "U52")
+					(reference "U36")
 					(unit 1)
 				)
 			)
@@ -4709,7 +5017,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c5fdf639-b5b5-4f3f-88da-8c6d864aa1dc")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR0112"
 			(at 168.91 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4775,7 +5083,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0121")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -4792,7 +5100,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3cac3f1-f561-4a54-bbee-aafaf7423442")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR0107"
 			(at 85.09 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4858,7 +5166,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0115")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 			)
@@ -4876,7 +5184,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8045b44-97ab-4f03-b5b5-487c2ec53540")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR0106"
 			(at 82.55 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4942,7 +5250,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0116")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
@@ -4960,7 +5268,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f263f2df-120f-4728-91f8-c9fd422220f1")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR0116"
 			(at 270.51 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -5026,7 +5334,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "#PWR0125")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -5041,10 +5349,10 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "f673236e-3deb-4311-9f17-f90b9eb29248")
-		(property "Reference" "LS77"
+		(property "Reference" "LS61"
 			(at 207.01 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5099,6 +5407,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" ""
+			(at 201.93 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a4e0e08f-ed74-4572-b532-5be8fa8ff28b")
 		)
@@ -5114,7 +5433,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/8f19b3c8-eaf0-4254-956c-7356016fbc52"
-					(reference "LS77")
+					(reference "LS61")
 					(unit 1)
 				)
 			)

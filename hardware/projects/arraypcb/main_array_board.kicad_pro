@@ -488,6 +488,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -565,8 +566,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "Default",
@@ -712,6 +713,54 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LCSC Part",
+          "name": "LCSC Part",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -770,7 +819,7 @@
         "uuid": "99c586a7-f027-4c7b-a635-6f953b4b7a4a"
       }
     ],
-    "used_designators": "U1-6,U8-166,Ue1,D1-13,C1-75,C84-108,R1-3,R14-35,#FLG1-5,J1,J3-11,SW1,FB1,LS1-256,#PWR1-359,#PWR368-379,#PWR381-387,#PWR389-450,#PWR453-454,#PWR457-495,#PWR498-523,L1-3",
+    "used_designators": "#FLG1-5,#PWR1-450,#PWR453-454,#PWR457-495,#PWR498-523,C1-75,C84-108,D1-13,D81-84,FB1,J1-11,L1-3,LS1-256,R1-3,R14-35,SW1,U1-166,Ue1",
     "variants": [
       {
         "description": "asdf",
@@ -779,30 +828,6 @@
     ]
   },
   "sheets": [
-    [
-      "de89ff7a-3cfc-4f81-afc2-8cb9be17c69a",
-      "link"
-    ],
-    [
-      "614e1dc5-529f-4cb8-b507-3d41bfeee72e",
-      "Power"
-    ],
-    [
-      "124face8-58c2-4205-b12d-f1668bceff11",
-      "FPGA_POWER"
-    ],
-    [
-      "03ef9555-17a6-4c9b-a8d2-579bd7835477",
-      "DEBUG_LED"
-    ],
-    [
-      "9c5ef320-ed14-4fbf-afec-63494d4e827d",
-      "CH340C"
-    ],
-    [
-      "6ee95b48-71d5-47eb-a0d0-d981eaeb0064",
-      "ARRAY_BOARD"
-    ],
     [
       "0f3d2ce9-a47d-4cde-91c0-443c62ee87f5",
       "Transducer"
@@ -824,12 +849,8 @@
       "Transducer5"
     ],
     [
-      "9b0773f2-9277-43b1-8255-51cc98bb0101",
-      "Transducer6"
-    ],
-    [
-      "0debcbe6-46ed-40bc-8a5e-65d36a09750f",
-      "Transducer7"
+      "99c586a7-f027-4c7b-a635-6f953b4b7a4a",
+      "main_array_board"
     ],
     [
       "39d1a75b-743f-4d6a-91a1-9e846e4b60b2",
@@ -858,6 +879,14 @@
     [
       "55e343a8-b6b1-4021-b1a1-77d085e68e0e",
       "Transducer14"
+    ],
+    [
+      "9b0773f2-9277-43b1-8255-51cc98bb0101",
+      "Transducer6"
+    ],
+    [
+      "0debcbe6-46ed-40bc-8a5e-65d36a09750f",
+      "Transducer7"
     ],
     [
       "e770d491-2ff4-466d-baa8-3c83515e5b31",
