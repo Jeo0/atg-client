@@ -1,0 +1,18 @@
+# KiCad writes LF line endings on every OS. Keep them LF in every checkout, so Git on
+# Windows (core.autocrlf=true) does not convert them and warn "LF will be replaced by CRLF".
+*.kicad_pcb   text eol=lf
+*.kicad_sch   text eol=lf
+*.kicad_pro   text eol=lf
+*.kicad_sym   text eol=lf
+*.kicad_mod   text eol=lf
+*.kicad_dru   text eol=lf
+*.kicad_wks   text eol=lf
+*.kicad_prl   text eol=lf
+sym-lib-table text eol=lf
+fp-lib-table  text eol=lf
+
+# 3D models: text formats, but huge and never reviewed line by line
+*.step -diff
+*.stp  -diff
+*.STEP -diff
+*.wrl  -diff

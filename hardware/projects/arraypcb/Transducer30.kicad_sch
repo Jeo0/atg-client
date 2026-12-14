@@ -5,7 +5,7 @@
 	(uuid "5dd7f0c1-1411-490b-9670-8c14101e4a8c")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Device:Speaker_Ultrasound"
+		(symbol "ATG_Device:Transducer_Ultrasonic_40kHz"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -26,7 +26,7 @@
 					(justify right)
 				)
 			)
-			(property "Value" "Speaker_Ultrasound"
+			(property "Value" "40kHz 10mm Ultrasonic Transducer"
 				(at 0.635 3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -37,7 +37,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 				(at -0.889 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -59,7 +59,7 @@
 					)
 				)
 			)
-			(property "Description" "Ultrasonic transducer"
+			(property "Description" "Ultrasonic transducer, 40 kHz, 10 mm diameter, 2 pins"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -81,7 +81,7 @@
 					)
 				)
 			)
-			(symbol "Speaker_Ultrasound_0_0"
+			(symbol "Transducer_Ultrasonic_40kHz_0_0"
 				(rectangle
 					(start -2.54 1.27)
 					(end 1.143 -3.81)
@@ -165,7 +165,7 @@
 					)
 				)
 			)
-			(symbol "Speaker_Ultrasound_1_1"
+			(symbol "Transducer_Ultrasonic_40kHz_1_1"
 				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -205,7 +205,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MIC4127YML-TR:MIC4127YML-TR"
+		(symbol "ATG_Driver_FET:MIC4127YML-TR"
 			(pin_names
 				(offset 0.254)
 			)
@@ -234,7 +234,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MLF-8_ML_MCH"
+			(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -611,7 +611,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:74HC595D,118"
+		(symbol "ATG_74xx:74HC595D,118"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -637,7 +637,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL"
+			(property "Footprint" "ATG_Package_SO:SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL"
 				(at 0 -16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1028,7 +1028,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:CC0805KRX7R9BB104"
+		(symbol "ATG_Device:CC0805KRX7R9BB104"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1054,7 +1054,7 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:C0805"
+			(property "Footprint" "ATG_Capacitor_SMD:C0805"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2726,7 +2726,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Speaker_Ultrasound")
+		(lib_id "ATG_Device:Transducer_Ultrasonic_40kHz")
 		(at 199.39 144.78 0)
 		(unit 1)
 		(body_style 1)
@@ -2748,7 +2748,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker_Ultrasound"
+		(property "Value" "40kHz 10mm Ultrasonic Transducer"
 			(at 204.47 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2759,7 +2759,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 			(at 198.501 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -3579,7 +3579,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Speaker_Ultrasound")
+		(lib_id "ATG_Device:Transducer_Ultrasonic_40kHz")
 		(at 199.39 107.95 0)
 		(unit 1)
 		(body_style 1)
@@ -3601,7 +3601,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker_Ultrasound"
+		(property "Value" "40kHz 10mm Ultrasonic Transducer"
 			(at 204.47 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3612,7 +3612,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 			(at 198.501 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3846,7 +3846,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CC0805KRX7R9BB104")
+		(lib_id "ATG_Device:CC0805KRX7R9BB104")
 		(at 59.69 147.32 270)
 		(unit 1)
 		(body_style 1)
@@ -3967,7 +3967,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MIC4127YML-TR:MIC4127YML-TR")
+		(lib_id "ATG_Driver_FET:MIC4127YML-TR")
 		(at 90.17 86.36 0)
 		(unit 1)
 		(body_style 1)
@@ -4277,7 +4277,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CC0805KRX7R9BB104")
+		(lib_id "ATG_Device:CC0805KRX7R9BB104")
 		(at 109.22 147.32 270)
 		(unit 1)
 		(body_style 1)
@@ -4310,7 +4310,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C0805"
+		(property "Footprint" "ATG_Capacitor_SMD:C0805"
 			(at 109.22 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4398,7 +4398,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MIC4127YML-TR:MIC4127YML-TR")
+		(lib_id "ATG_Driver_FET:MIC4127YML-TR")
 		(at 88.9 58.42 0)
 		(unit 1)
 		(body_style 1)
@@ -4540,7 +4540,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Speaker_Ultrasound")
+		(lib_id "ATG_Device:Transducer_Ultrasonic_40kHz")
 		(at 196.85 55.88 0)
 		(unit 1)
 		(body_style 1)
@@ -4562,7 +4562,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker_Ultrasound"
+		(property "Value" "40kHz 10mm Ultrasonic Transducer"
 			(at 201.93 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4573,7 +4573,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 			(at 195.961 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4723,7 +4723,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Speaker_Ultrasound")
+		(lib_id "ATG_Device:Transducer_Ultrasonic_40kHz")
 		(at 196.85 74.93 0)
 		(unit 1)
 		(body_style 1)
@@ -4745,7 +4745,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker_Ultrasound"
+		(property "Value" "40kHz 10mm Ultrasonic Transducer"
 			(at 201.93 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4756,7 +4756,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 			(at 195.961 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -4906,7 +4906,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Speaker_Ultrasound")
+		(lib_id "ATG_Device:Transducer_Ultrasonic_40kHz")
 		(at 195.58 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -4928,7 +4928,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker_Ultrasound"
+		(property "Value" "40kHz 10mm Ultrasonic Transducer"
 			(at 200.66 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4939,7 +4939,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 			(at 194.691 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5173,7 +5173,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CC0805KRX7R9BB104")
+		(lib_id "ATG_Device:CC0805KRX7R9BB104")
 		(at 121.92 147.32 270)
 		(unit 1)
 		(body_style 1)
@@ -5294,7 +5294,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MIC4127YML-TR:MIC4127YML-TR")
+		(lib_id "ATG_Driver_FET:MIC4127YML-TR")
 		(at 88.9 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -5520,7 +5520,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Speaker_Ultrasound")
+		(lib_id "ATG_Device:Transducer_Ultrasonic_40kHz")
 		(at 199.39 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -5542,7 +5542,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker_Ultrasound"
+		(property "Value" "40kHz 10mm Ultrasonic Transducer"
 			(at 204.47 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5553,7 +5553,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 			(at 198.501 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -5619,7 +5619,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CC0805KRX7R9BB104")
+		(lib_id "ATG_Device:CC0805KRX7R9BB104")
 		(at 135.89 147.32 270)
 		(unit 1)
 		(body_style 1)
@@ -5652,7 +5652,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C0805"
+		(property "Footprint" "ATG_Capacitor_SMD:C0805"
 			(at 135.89 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5824,7 +5824,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:CC0805KRX7R9BB104")
+		(lib_id "ATG_Device:CC0805KRX7R9BB104")
 		(at 96.52 147.32 270)
 		(unit 1)
 		(body_style 1)
@@ -5857,7 +5857,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:C0805"
+		(property "Footprint" "ATG_Capacitor_SMD:C0805"
 			(at 96.52 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -6028,7 +6028,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Speaker_Ultrasound")
+		(lib_id "ATG_Device:Transducer_Ultrasonic_40kHz")
 		(at 198.12 92.71 0)
 		(unit 1)
 		(body_style 1)
@@ -6050,7 +6050,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker_Ultrasound"
+		(property "Value" "40kHz 10mm Ultrasonic Transducer"
 			(at 203.2 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6061,7 +6061,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 			(at 197.231 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6211,7 +6211,7 @@
 		)
 	)
 	(symbol
-		(lib_id "MIC4127YML-TR:MIC4127YML-TR")
+		(lib_id "ATG_Driver_FET:MIC4127YML-TR")
 		(at 90.17 29.21 0)
 		(unit 1)
 		(body_style 1)
@@ -6437,7 +6437,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Speaker_Ultrasound")
+		(lib_id "ATG_Device:Transducer_Ultrasonic_40kHz")
 		(at 195.58 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -6459,7 +6459,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Speaker_Ultrasound"
+		(property "Value" "40kHz 10mm Ultrasonic Transducer"
 			(at 200.66 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6470,7 +6470,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Buzzer_Beeper:Buzzer_15x7.5RM7.6"
+		(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
 			(at 194.691 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -6536,7 +6536,7 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:74HC595D,118")
+		(lib_id "ATG_74xx:74HC595D,118")
 		(at 58.42 40.64 0)
 		(unit 1)
 		(body_style 1)
