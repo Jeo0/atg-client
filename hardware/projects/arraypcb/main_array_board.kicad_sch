@@ -5,160 +5,6 @@
 	(uuid "99c586a7-f027-4c7b-a635-6f953b4b7a4a")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Diode:SMAJ20A"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SMAJ20A"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SMA"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-				(at -1.27 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "400W unidirectional Transient Voltage Suppressor, 20.0Vr, SMA(DO-214AC)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "unidirectional diode TVS voltage suppressor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SMA*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SMAJ20A_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SMAJ20A_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "A1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ATG_Connector:SSM-120-X-DV-A-K-XX"
 			(pin_names
 				(offset 1.016)
@@ -2135,6 +1981,16 @@
 	)
 	(wire
 		(pts
+			(xy 177.8 97.79) (xy 177.8 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "200e1151-07da-4070-89ad-50250a272da5")
+	)
+	(wire
+		(pts
 			(xy 243.84 97.79) (xy 272.415 97.79)
 		)
 		(stroke
@@ -2252,6 +2108,16 @@
 			(type default)
 		)
 		(uuid "38eb13b7-5b73-4468-bcf4-01acfbb1c69b")
+	)
+	(wire
+		(pts
+			(xy 196.85 97.79) (xy 196.85 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bfc5b3d-9a60-4888-a93a-019d0ad8797e")
 	)
 	(wire
 		(pts
@@ -3105,16 +2971,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 97.79) (xy 196.85 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e38df4f9-d476-42f1-aada-9c8aba5c86a9")
-	)
-	(wire
-		(pts
 			(xy 196.85 64.77) (xy 196.85 67.31)
 		)
 		(stroke
@@ -3132,16 +2988,6 @@
 			(type default)
 		)
 		(uuid "e51ba129-be55-46e2-bd34-f54e782c37fd")
-	)
-	(wire
-		(pts
-			(xy 177.8 97.79) (xy 177.8 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7fb398d-d94f-4be3-bbae-6ff740d5a48e")
 	)
 	(wire
 		(pts
@@ -3780,7 +3626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "10c53ca8-c891-4fb2-9cf5-15d8ec1ec2aa")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR0117"
 			(at 106.68 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3846,7 +3692,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR067")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 			)
@@ -3864,7 +3710,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "49a30230-eee6-4207-9e0d-85573451f5cf")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR0119"
 			(at 175.26 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -3930,7 +3776,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR069")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 			)
@@ -3948,7 +3794,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b0fb129-1437-401c-a3de-79c9902bde08")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR0127"
 			(at 268.605 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -4014,7 +3860,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR077")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 			)
@@ -4031,7 +3877,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53cd5e41-c6cc-451e-b8ea-3ba90a13f3f7")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR0123"
 			(at 196.85 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4097,7 +3943,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR073")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -4115,7 +3961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74fa4132-e33f-4b68-bcf5-6004baa8be02")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR0121"
 			(at 177.8 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4175,7 +4021,7 @@
 		(instances
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR071")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 			)
@@ -4777,7 +4623,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8eff472a-6633-4564-bb98-2097a6463899")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR0118"
 			(at 110.49 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4843,7 +4689,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR068")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 			)
@@ -4860,7 +4706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "937ec6bd-3906-4f01-ab2f-786f105f0146")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR0116"
 			(at 102.87 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -4926,7 +4772,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR066")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 			)
@@ -4943,7 +4789,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a807acb6-c58f-4967-85b4-cd64b1c8996b")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR0125"
 			(at 199.39 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5009,7 +4855,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR075")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -5027,7 +4873,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b2f4dbbd-9203-4e06-89f3-d3a08b24e0cf")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR0128"
 			(at 272.415 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5093,122 +4939,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR078")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMAJ20A")
-		(at 196.85 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b525010e-1ecc-4178-bfb7-e1da1ed3b8eb")
-		(property "Reference" "D2"
-			(at 199.39 106.6799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SMAJ20A"
-			(at 199.39 109.2199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 201.93 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C908772.pdf"
-			(at 196.85 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 20.0Vr, SMA(DO-214AC)"
-			(at 196.85 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C908772"
-			(at 196.85 107.95 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "GOODWORK"
-			(at 196.85 107.95 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SMAJ20A"
-			(at 196.85 107.95 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0837e48f-b3a5-4da6-95a9-25056ec701ed")
-		)
-		(pin "2"
-			(uuid "bb4a02a0-4e2c-4e93-a098-0b93bdc211e9")
-		)
-		(instances
-			(project "main_array_board"
-				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "D2")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 			)
@@ -5226,7 +4957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d41925b3-8391-43bc-9c82-c8d113afec8d")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR0124"
 			(at 196.85 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5286,7 +5017,7 @@
 		(instances
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR074")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -5304,7 +5035,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8025c21-4fbb-414e-b9fb-d96758609d4e")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR0122"
 			(at 187.96 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5370,7 +5101,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR072")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 			)
@@ -5389,7 +5120,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e1bc2c36-8bf9-4c32-b8a5-583a12b25d06")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR0126"
 			(at 264.795 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5455,7 +5186,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR076")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 			)
@@ -5473,7 +5204,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef44edd8-5d25-482f-8d19-1d03cc8f1e7b")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR0120"
 			(at 177.8 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5539,121 +5270,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "#PWR070")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:SMAJ20A")
-		(at 177.8 107.95 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f81649c9-a07a-47d3-8cd5-c28588cd9298")
-		(property "Reference" "D1"
-			(at 180.34 106.6799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SMAJ20A"
-			(at 179.07 108.712 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 182.88 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C908772.pdf"
-			(at 177.8 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "400W unidirectional Transient Voltage Suppressor, 20.0Vr, SMA(DO-214AC)"
-			(at 177.8 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C908772"
-			(at 177.8 107.95 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MANUFACTURER" "GOODWORK"
-			(at 177.8 107.95 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SMAJ20A"
-			(at 177.8 107.95 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "044097d6-e650-41df-a7c4-e781f2027c08")
-		)
-		(pin "2"
-			(uuid "fcda6316-4b89-4c98-ae4a-23272edc741b")
-		)
-		(instances
-			(project "main_array_board"
-				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a"
-					(reference "D1")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 			)

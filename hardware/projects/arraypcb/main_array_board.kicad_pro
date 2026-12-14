@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -661,7 +664,7 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
-          "show": true
+          "show": false
         },
         {
           "group_by": true,
@@ -703,7 +706,7 @@
           "group_by": false,
           "label": "Description",
           "name": "Description",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -727,7 +730,7 @@
           "group_by": false,
           "label": "SOURCE_URL",
           "name": "SOURCE_URL",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -816,7 +819,7 @@
         "uuid": "99c586a7-f027-4c7b-a635-6f953b4b7a4a"
       }
     ],
-    "used_designators": "R1-3,R14-35,#FLG1-5,J1-11,#PWR1-450,#PWR453-454,#PWR457-495,#PWR498-523,D1-13,D81-84,L1-3,C1-75,C84-108,FB1,LS1-256,SW1,U1-166,Ue1",
+    "used_designators": "#FLG1-5,#PWR1-749,C1-160,D1-13,D81-84,FB1,J1-11,L1-3,LS1-256,Q1-128,R1-3,R14-35,SW1,TR1-256,U1-166,Ue1",
     "variants": [
       {
         "description": "asdf",

@@ -5,612 +5,6 @@
 	(uuid "0e3f05fe-bf5c-4c8b-a0d2-3c75bb26eef9")
 	(paper "A4")
 	(lib_symbols
-		(symbol "ATG_Device:Transducer_Ultrasonic_40kHz"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LS"
-				(at 0.635 5.715 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Value" "40kHz 10mm Ultrasonic Transducer"
-				(at 0.635 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
-				(at -0.889 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at -0.889 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Ultrasonic transducer, 40 kHz, 10 mm diameter, 2 pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "crystal speaker ultrasonic transducer"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Transducer_Ultrasonic_40kHz_0_0"
-				(rectangle
-					(start -2.54 1.27)
-					(end 1.143 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -2.032 -0.635)
-					(end 0.635 -1.905)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.651 -0.254) (xy 0.381 -0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.651 -2.286) (xy 0.381 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -0.254) (xy -0.635 0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.635 -2.286) (xy -0.635 -3.048)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.143 1.27) (xy 3.683 3.81) (xy 3.683 -6.35) (xy 1.143 -3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Transducer_Ultrasonic_40kHz_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -5.08 -2.54 0)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "ATG_Driver_FET:MIC4127YML-TR"
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 27.94 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Value" "MIC4127YML-TR"
-				(at 27.94 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.524 1.524)
-					)
-				)
-			)
-			(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Datasheet" "MIC4127YML-TR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "MIC4127YML-TR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "MLF-8_ML_MCH MLF-8_ML_MCH-M MLF-8_ML_MCH-L"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MIC4127YML-TR_0_1"
-				(polyline
-					(pts
-						(xy 7.0993 -2.54) (xy 6.0579 -2.0193)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.0993 -2.54) (xy 6.0579 -3.0607)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.0993 -7.62) (xy 6.0579 -7.0993)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.0993 -7.62) (xy 6.0579 -8.1407)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 -15.24)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -15.24) (xy 48.26 -15.24)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.26 5.08) (xy 7.62 5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.26 -15.24) (xy 48.26 5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.7807 -4.5593) (xy 49.8221 -5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.7807 -5.6007) (xy 49.8221 -5.08)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.7807 -9.6393) (xy 49.8221 -10.16)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 48.7807 -10.6807) (xy 49.8221 -10.16)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin no_connect line
-					(at 0 0 0)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -2.54 0)
-					(length 7.62)
-					(name "INA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -5.08 0)
-					(length 7.62)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at 0 -7.62 0)
-					(length 7.62)
-					(name "INB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 55.88 -10.16 180)
-					(length 7.62)
-					(name "OUTB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 55.88 -7.62 180)
-					(length 7.62)
-					(name "VS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 55.88 -5.08 180)
-					(length 7.62)
-					(name "OUTA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 55.88 -2.54 180)
-					(length 7.62)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin unspecified line
-					(at 55.88 0 180)
-					(length 7.62)
-					(name "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ATG_74xx:74HC595D,118"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1209,6 +603,612 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ATG_Device:Transducer_Ultrasonic_40kHz"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "LS"
+				(at 0.635 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "40kHz 10mm Ultrasonic Transducer"
+				(at 0.635 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "ATG_Buzzer_Beeper:Transducer_Ultrasonic_D10.0mm_P5.00mm"
+				(at -0.889 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at -0.889 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Ultrasonic transducer, 40 kHz, 10 mm diameter, 2 pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "crystal speaker ultrasonic transducer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Transducer_Ultrasonic_40kHz_0_0"
+				(rectangle
+					(start -2.54 1.27)
+					(end 1.143 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -2.032 -0.635)
+					(end 0.635 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 -0.254) (xy 0.381 -0.254)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 -2.286) (xy 0.381 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -0.254) (xy -0.635 0.508)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -2.286) (xy -0.635 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 1.27) (xy 3.683 3.81) (xy 3.683 -6.35) (xy 1.143 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Transducer_Ultrasonic_40kHz_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ATG_Driver_FET:MIC4127YML-TR"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 27.94 10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "MIC4127YML-TR"
+				(at 27.94 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "ATG_Package_DFN_QFN:MLF-8_ML_MCH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "MIC4127YML-TR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MIC4127YML-TR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MLF-8_ML_MCH MLF-8_ML_MCH-M MLF-8_ML_MCH-L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MIC4127YML-TR_0_1"
+				(polyline
+					(pts
+						(xy 7.0993 -2.54) (xy 6.0579 -2.0193)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.0993 -2.54) (xy 6.0579 -3.0607)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.0993 -7.62) (xy 6.0579 -7.0993)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.0993 -7.62) (xy 6.0579 -8.1407)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 -15.24)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -15.24) (xy 48.26 -15.24)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 5.08) (xy 7.62 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.26 -15.24) (xy 48.26 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.7807 -4.5593) (xy 49.8221 -5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.7807 -5.6007) (xy 49.8221 -5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.7807 -9.6393) (xy 49.8221 -10.16)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 48.7807 -10.6807) (xy 49.8221 -10.16)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin no_connect line
+					(at 0 0 0)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -2.54 0)
+					(length 7.62)
+					(name "INA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -5.08 0)
+					(length 7.62)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 -7.62 0)
+					(length 7.62)
+					(name "INB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -10.16 180)
+					(length 7.62)
+					(name "OUTB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 55.88 -7.62 180)
+					(length 7.62)
+					(name "VS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 55.88 -5.08 180)
+					(length 7.62)
+					(name "OUTA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 55.88 -2.54 180)
+					(length 7.62)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 55.88 0 180)
+					(length 7.62)
+					(name "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2653,7 +2653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10172f0b-02f5-49d2-8857-3fc6b05e588a")
-		(property "Reference" "#PWR0488"
+		(property "Reference" "#PWR0424"
 			(at 153.67 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -2719,7 +2719,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0488")
+					(reference "#PWR0424")
 					(unit 1)
 				)
 			)
@@ -2737,7 +2737,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1575a384-d88f-417a-9485-9c0f11743199")
-		(property "Reference" "C107"
+		(property "Reference" "C89"
 			(at 129.54 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2759,7 +2759,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "ATG_Capacitor_SMD:C0805"
 			(at 127 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -2840,7 +2840,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "C107")
+					(reference "C89")
 					(unit 1)
 				)
 			)
@@ -2869,7 +2869,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40kHz 10mm Ultrasonic Transducer"
+		(property "Value" "MSO-P1Z1040AH07T"
 			(at 207.01 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,7 +2891,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlrorwxhjiilll5q.ldycdn.com/MSO-P1Z1040AH07T-aidnmBpoKliRlnSiirkjipir.doc"
 			(at 201.041 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2914,6 +2914,17 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 201.93 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Manorshi"
 			(at 201.93 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -2968,7 +2979,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40kHz 10mm Ultrasonic Transducer"
+		(property "Value" "MSO-P1Z1040AH07T"
 			(at 209.55 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2990,7 +3001,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlrorwxhjiilll5q.ldycdn.com/MSO-P1Z1040AH07T-aidnmBpoKliRlnSiirkjipir.doc"
 			(at 203.581 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3013,6 +3024,17 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 204.47 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Manorshi"
 			(at 204.47 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -3055,7 +3077,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "214f3256-fa00-48ea-9d77-39b8e497f760")
-		(property "Reference" "#PWR0603"
+		(property "Reference" "#PWR0409"
 			(at 86.36 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -3121,7 +3143,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0603")
+					(reference "#PWR0409")
 					(unit 1)
 				)
 			)
@@ -3139,7 +3161,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3483503e-00c5-44fb-9e94-f45d9662ff7c")
-		(property "Reference" "#PWR0729"
+		(property "Reference" "#PWR0417"
 			(at 114.3 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -3205,7 +3227,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0729")
+					(reference "#PWR0417")
 					(unit 1)
 				)
 			)
@@ -3222,7 +3244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3abaa2ef-4f2b-40ed-bfc1-139d631e82bd")
-		(property "Reference" "#PWR0605"
+		(property "Reference" "#PWR0412"
 			(at 95.25 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3288,7 +3310,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0605")
+					(reference "#PWR0412")
 					(unit 1)
 				)
 			)
@@ -3306,7 +3328,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47cf7a52-c179-42f3-8f5a-e067a7cdf31c")
-		(property "Reference" "#PWR0730"
+		(property "Reference" "#PWR0420"
 			(at 140.97 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -3372,7 +3394,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0730")
+					(reference "#PWR0420")
 					(unit 1)
 				)
 			)
@@ -3390,7 +3412,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b45d053-2021-4b01-8d6c-66be0a470a9b")
-		(property "Reference" "#PWR0731"
+		(property "Reference" "#PWR0421"
 			(at 140.97 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -3456,7 +3478,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0731")
+					(reference "#PWR0421")
 					(unit 1)
 				)
 			)
@@ -3474,7 +3496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a24bfee-6979-4176-bfc3-2e14cea205e5")
-		(property "Reference" "#PWR0239"
+		(property "Reference" "#PWR0411"
 			(at 93.98 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3540,7 +3562,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0239")
+					(reference "#PWR0411")
 					(unit 1)
 				)
 			)
@@ -3558,7 +3580,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e0f0764-99da-48c5-9d3e-35d948d1cc2f")
-		(property "Reference" "C84"
+		(property "Reference" "C88"
 			(at 116.84 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3661,7 +3683,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "C84")
+					(reference "C88")
 					(unit 1)
 				)
 			)
@@ -3679,7 +3701,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "60f88110-2de6-4f67-b9c7-ad4edaf76401")
-		(property "Reference" "#PWR0728"
+		(property "Reference" "#PWR0416"
 			(at 114.3 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -3745,7 +3767,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0728")
+					(reference "#PWR0416")
 					(unit 1)
 				)
 			)
@@ -3763,7 +3785,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62907c01-b654-4efa-93ec-d01e7899bb15")
-		(property "Reference" "C108"
+		(property "Reference" "C90"
 			(at 143.51 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3866,7 +3888,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "C108")
+					(reference "C90")
 					(unit 1)
 				)
 			)
@@ -3884,7 +3906,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a575fd2-72c3-4877-8d28-2b9298e957c3")
-		(property "Reference" "#PWR0246"
+		(property "Reference" "#PWR0418"
 			(at 127 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -3950,7 +3972,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0246")
+					(reference "#PWR0418")
 					(unit 1)
 				)
 			)
@@ -3968,7 +3990,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b29fc0f-f63b-44e9-b63c-8e2b7f76c76d")
-		(property "Reference" "#PWR0727"
+		(property "Reference" "#PWR0415"
 			(at 101.6 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4034,7 +4056,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0727")
+					(reference "#PWR0415")
 					(unit 1)
 				)
 			)
@@ -4052,7 +4074,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6d123532-e876-4675-8659-81b8a687b5d6")
-		(property "Reference" "#PWR0489"
+		(property "Reference" "#PWR0423"
 			(at 152.4 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -4118,7 +4140,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0489")
+					(reference "#PWR0423")
 					(unit 1)
 				)
 			)
@@ -4136,7 +4158,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7210e54f-0eb2-4c8b-a90c-79ad80772662")
-		(property "Reference" "C98"
+		(property "Reference" "C86"
 			(at 67.31 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4158,7 +4180,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "ATG_Capacitor_SMD:C0805"
 			(at 64.77 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4239,7 +4261,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "C98")
+					(reference "C86")
 					(unit 1)
 				)
 			)
@@ -4257,7 +4279,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b31b80b-804e-4108-8c53-452747ed3ef9")
-		(property "Reference" "#PWR0244"
+		(property "Reference" "#PWR0406"
 			(at 64.77 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -4323,7 +4345,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0244")
+					(reference "#PWR0406")
 					(unit 1)
 				)
 			)
@@ -4352,7 +4374,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40kHz 10mm Ultrasonic Transducer"
+		(property "Value" "MSO-P1Z1040AH07T"
 			(at 208.28 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4374,7 +4396,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlrorwxhjiilll5q.ldycdn.com/MSO-P1Z1040AH07T-aidnmBpoKliRlnSiirkjipir.doc"
 			(at 202.311 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4397,6 +4419,17 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 203.2 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Manorshi"
 			(at 203.2 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4582,7 +4615,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "892d7261-3a7f-4a96-8a71-f3f6c53064da")
-		(property "Reference" "#PWR0245"
+		(property "Reference" "#PWR0407"
 			(at 64.77 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -4648,7 +4681,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0245")
+					(reference "#PWR0407")
 					(unit 1)
 				)
 			)
@@ -4677,7 +4710,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40kHz 10mm Ultrasonic Transducer"
+		(property "Value" "MSO-P1Z1040AH07T"
 			(at 205.74 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4699,7 +4732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlrorwxhjiilll5q.ldycdn.com/MSO-P1Z1040AH07T-aidnmBpoKliRlnSiirkjipir.doc"
 			(at 199.771 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -4722,6 +4755,17 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 200.66 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Manorshi"
 			(at 200.66 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -4765,7 +4809,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9e5beb0d-d386-4c45-80f6-dc450a6e6293")
-		(property "Reference" "#PWR0242"
+		(property "Reference" "#PWR0426"
 			(at 170.18 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -4831,7 +4875,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0242")
+					(reference "#PWR0426")
 					(unit 1)
 				)
 			)
@@ -4860,7 +4904,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40kHz 10mm Ultrasonic Transducer"
+		(property "Value" "MSO-P1Z1040AH07T"
 			(at 209.55 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4882,7 +4926,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlrorwxhjiilll5q.ldycdn.com/MSO-P1Z1040AH07T-aidnmBpoKliRlnSiirkjipir.doc"
 			(at 203.581 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4905,6 +4949,17 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 204.47 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Manorshi"
 			(at 204.47 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -4959,7 +5014,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40kHz 10mm Ultrasonic Transducer"
+		(property "Value" "MSO-P1Z1040AH07T"
 			(at 205.74 43.1799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4981,7 +5036,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlrorwxhjiilll5q.ldycdn.com/MSO-P1Z1040AH07T-aidnmBpoKliRlnSiirkjipir.doc"
 			(at 199.771 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -5004,6 +5059,17 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 200.66 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Manorshi"
 			(at 200.66 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5046,7 +5112,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "addebe9c-788b-43e8-82a5-5efb307675bb")
-		(property "Reference" "#PWR0235"
+		(property "Reference" "#PWR0405"
 			(at 53.34 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5112,7 +5178,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0235")
+					(reference "#PWR0405")
 					(unit 1)
 				)
 			)
@@ -5141,7 +5207,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40kHz 10mm Ultrasonic Transducer"
+		(property "Value" "MSO-P1Z1040AH07T"
 			(at 207.01 58.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5163,7 +5229,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlrorwxhjiilll5q.ldycdn.com/MSO-P1Z1040AH07T-aidnmBpoKliRlnSiirkjipir.doc"
 			(at 201.041 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5186,6 +5252,17 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 201.93 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Manorshi"
 			(at 201.93 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5392,7 +5469,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b55c4ba6-9956-47fc-b790-d131dec33eab")
-		(property "Reference" "#PWR0238"
+		(property "Reference" "#PWR0410"
 			(at 93.98 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -5458,7 +5535,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0238")
+					(reference "#PWR0410")
 					(unit 1)
 				)
 			)
@@ -5618,7 +5695,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcb34d67-0e1b-4c9c-b218-8229e60cc677")
-		(property "Reference" "#PWR0726"
+		(property "Reference" "#PWR0414"
 			(at 101.6 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5684,7 +5761,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0726")
+					(reference "#PWR0414")
 					(unit 1)
 				)
 			)
@@ -5844,7 +5921,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c86df499-8325-4ef7-843c-0eedffca0268")
-		(property "Reference" "#PWR0490"
+		(property "Reference" "#PWR0425"
 			(at 153.67 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5910,7 +5987,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0490")
+					(reference "#PWR0425")
 					(unit 1)
 				)
 			)
@@ -5928,7 +6005,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3d7fce5-ccfa-4238-b619-0d9bd43d9f91")
-		(property "Reference" "#PWR0487"
+		(property "Reference" "#PWR0422"
 			(at 152.4 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -5994,7 +6071,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0487")
+					(reference "#PWR0422")
 					(unit 1)
 				)
 			)
@@ -6012,7 +6089,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d634a24d-6905-45ff-869b-55f639f0a041")
-		(property "Reference" "#PWR0241"
+		(property "Reference" "#PWR0413"
 			(at 95.25 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -6078,7 +6155,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0241")
+					(reference "#PWR0413")
 					(unit 1)
 				)
 			)
@@ -6107,7 +6184,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "40kHz 10mm Ultrasonic Transducer"
+		(property "Value" "MSO-P1Z1040AH07T"
 			(at 209.55 147.3199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6129,7 +6206,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://jlrorwxhjiilll5q.ldycdn.com/MSO-P1Z1040AH07T-aidnmBpoKliRlnSiirkjipir.doc"
 			(at 203.581 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -6152,6 +6229,17 @@
 			)
 		)
 		(property "LCSC Part" ""
+			(at 204.47 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MANUFACTURER" "Manorshi"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6337,7 +6425,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7d35f6d-44cf-4328-852b-d3e992974288")
-		(property "Reference" "#PWR0243"
+		(property "Reference" "#PWR0427"
 			(at 193.04 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -6403,7 +6491,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0243")
+					(reference "#PWR0427")
 					(unit 1)
 				)
 			)
@@ -6421,7 +6509,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee3065b4-a03c-46c2-b580-c7ee2fe6700b")
-		(property "Reference" "#PWR0247"
+		(property "Reference" "#PWR0419"
 			(at 127 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -6487,7 +6575,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0247")
+					(reference "#PWR0419")
 					(unit 1)
 				)
 			)
@@ -6505,7 +6593,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f6113605-8017-41d4-a866-0950fb6fb44a")
-		(property "Reference" "C83"
+		(property "Reference" "C87"
 			(at 104.14 146.05 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6608,7 +6696,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "C83")
+					(reference "C87")
 					(unit 1)
 				)
 			)
@@ -6626,7 +6714,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa1e3cfd-f26d-41d9-a5b3-fac5c17891b9")
-		(property "Reference" "#PWR0604"
+		(property "Reference" "#PWR0408"
 			(at 81.28 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6692,7 +6780,7 @@
 			)
 			(project "main_array_board"
 				(path "/99c586a7-f027-4c7b-a635-6f953b4b7a4a/437fc688-715f-4844-bc57-9a24b13e1c98"
-					(reference "#PWR0604")
+					(reference "#PWR0408")
 					(unit 1)
 				)
 			)
